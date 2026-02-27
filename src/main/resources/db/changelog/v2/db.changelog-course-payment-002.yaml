@@ -1,0 +1,13 @@
+databaseChangeLog:
+  - changeSet:
+      id: modify-cars-status-type
+      author: Farid Calalov
+      changes:
+        - addColumn:
+            tableName: mscard
+            columns:
+              - column:
+                  name: card_status
+                  type: varchar(50)
+                  constraints:
+                    nullable: false
