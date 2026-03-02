@@ -6,7 +6,7 @@ import lombok.NoArgsConstructor;
 @Data
 @AllArgsConstructor
 @NoArgsConstructor
-public class CardRequestDto {
+public class ClientCardRequestDto {
     private String pan;
     private String cvv;
     private Double amount;

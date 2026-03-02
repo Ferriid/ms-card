@@ -2,10 +2,9 @@ package com.example.mscard.Dto;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;
-import lombok.NoArgsConstructor;
 
 @Data
 @AllArgsConstructor
-public class CardResponseDto {
+public class ClientCardResponseDto {
     private String message;
 }
