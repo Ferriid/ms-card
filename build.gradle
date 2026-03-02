@@ -9,7 +9,7 @@ ext {
 
 group = 'com.example'
 version = '0.0.1-SNAPSHOT'
-description = 'ms-course'
+description = 'ms-card'
 
 java {
     toolchain {

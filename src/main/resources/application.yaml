@@ -20,13 +20,13 @@ spring:
 
   datasource:
     driver-class-name: org.postgresql.Driver
-    url: jdbc:postgresql://localhost:5433/mydatabase
-    username: myuser
-    password: secret
+    url: jdbc:postgresql://localhost:5432/main_db
+    username: admin
+    password: 1234
   jpa:
     show-sql: true
     hibernate:
-      ddl-auto: validate
+      ddl-auto: update
   data:
     redis:
       host: redis

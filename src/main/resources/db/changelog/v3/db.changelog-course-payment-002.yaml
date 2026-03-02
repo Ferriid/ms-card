@@ -1,0 +1,9 @@
+databaseChangeLog:
+  - changeSet:
+      id: modify-userid-type
+      author: Farid Calalov
+      changes:
+        - modifyDataType:
+            tableName: mscard
+            columnName: user_id
+            newDataType: VARCHAR(7)
